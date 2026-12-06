@@ -1,13 +1,13 @@
 cask "mivark" do
-  version "0.1.7"
+  version "0.1.8"
 
   on_arm do
-    sha256 "9c5760bfd328ad72693cc86652a770fb2823e54cd410a65f28ff4bed9ec74b29"
+    sha256 "af07fa6b9157926477fa6f0631c47f9b04b4cc0f59d954f595a5af8a16b15b4d"
     url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-arm64.zip"
   end
 
   on_intel do
-    sha256 "f9f47a741c56b9d5bc384520cf0f9e1de267eb5895657f01405343b2d99966af"
+    sha256 "b3fc47925d2397aa0f130592e75306f4fc7cfd798285c17251dda3eaa14b5aa1"
     url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-x64.zip"
   end
 
