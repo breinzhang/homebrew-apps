@@ -1,19 +1,15 @@
 cask "mivark" do
-  version "0.1.10"
+  version "0.2.0"
 
-  on_arm do
-    sha256 "bb3d3f7c95618e9a3f37af66b0746d27bd708782779f24714b48b60564d304eb"
-    url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-arm64.zip"
-  end
-
-  on_intel do
-    sha256 "95bbe8a1401e3afd98198c55b61dff52f085024086e07bf0f9a02ad2d8b33459"
-    url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-x64.zip"
-  end
+  sha256 "98bc78dfd40df850c4d3e6985b15d4822a63dbc3b10be58e48eff892b54523a5"
+  url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-arm64.zip"
 
   name "Mivark"
   desc "Local Markdown editor and JSON and image viewer"
   homepage "https://github.com/breinzhang/mivark"
+
+  auto_updates true
+  depends_on arch: :arm64
 
   app "Mivark.app"
 end
