@@ -30,6 +30,12 @@ brew uninstall --cask mivark
 | --- | --- | --- | --- |
 | `mivark` | Local-first desktop Markdown and JSON editor with PDF and image viewing | [breinzhang/mivark](https://github.com/breinzhang/mivark) | `brew install --cask breinzhang/apps/mivark` |
 
+## Available Formulae
+
+| Tool | Description | Repository | Install |
+| --- | --- | --- | --- |
+| `agstow` | Link shared AI coding agent assets into project workspaces | [breinzhang/agstow](https://github.com/breinzhang/agstow) | `brew install breinzhang/apps/agstow` |
+
 ## Repository Structure
 
 - `Casks/` — macOS GUI application casks
