@@ -29,6 +29,7 @@ brew uninstall --cask mivark
 | App | Description | Repository | Install |
 | --- | --- | --- | --- |
 | `mivark` | Local-first desktop Markdown and JSON editor with PDF and image viewing | [breinzhang/mivark](https://github.com/breinzhang/mivark) | `brew install --cask breinzhang/apps/mivark` |
+| `macpowertoys` | Menu bar utilities for input, monitoring, translation, dictation, and recording | [breinzhang/MacPowerToys](https://github.com/breinzhang/MacPowerToys) | `brew install --cask breinzhang/apps/macpowertoys` |
 
 ## Available Formulae
 
