@@ -1,6 +1,6 @@
 cask "macpowertoys" do
-  version "0.2.0"
-  sha256 "349a79916f7918c1ff41166c190da51b6baff45a96a1b11ed3173e0d711ae546"
+  version "0.2.1"
+  sha256 "d0d097429d3cad7631bebd5e4be8a6921683ebd2f59acba55cf5804726369870"
 
   url "https://github.com/breinzhang/MacPowerToys/releases/download/v#{version}/MacPowerToys-#{version}-arm64.zip"
   name "MacPowerToys"
