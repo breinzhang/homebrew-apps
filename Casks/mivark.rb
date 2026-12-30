@@ -1,7 +1,7 @@
 cask "mivark" do
-  version "0.3.2"
+  version "0.3.3"
 
-  sha256 "3435ce0612e816a4f2d82a158b346103415b12e99023a1f5bbfba0edd2f2aa1a"
+  sha256 "e2e6db87768c5b8b27f64a1652747f33fc81f3d2ddc2173060f2a62ba7253ffe"
   url "https://github.com/breinzhang/mivark/releases/download/v#{version}/Mivark-#{version}-darwin-arm64.zip"
 
   name "Mivark"
